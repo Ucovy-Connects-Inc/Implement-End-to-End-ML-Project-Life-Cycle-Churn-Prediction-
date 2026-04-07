@@ -1,0 +1,31 @@
+feature,psi,drift_flag
+mean fractal dimension,1.2536,check
+mean texture,0.5165,check
+area error,0.3738,check
+mean area,0.3592,check
+worst symmetry,0.3586,check
+mean symmetry,0.3296,check
+smoothness error,0.3171,check
+mean concavity,0.3057,check
+perimeter error,0.305,check
+radius error,0.2919,check
+worst fractal dimension,0.2686,check
+mean radius,0.2348,check
+mean smoothness,0.2259,check
+mean compactness,0.2255,check
+texture error,0.2235,check
+worst concavity,0.2174,check
+worst texture,0.2141,check
+fractal dimension error,0.1776,stable
+mean concave points,0.1668,stable
+symmetry error,0.1666,stable
+worst perimeter,0.1632,stable
+worst compactness,0.1588,stable
+worst radius,0.1524,stable
+worst smoothness,0.1434,stable
+concavity error,0.138,stable
+worst area,0.1165,stable
+mean perimeter,0.0808,stable
+compactness error,0.0725,stable
+concave points error,0.0696,stable
+worst concave points,0.0501,stable
