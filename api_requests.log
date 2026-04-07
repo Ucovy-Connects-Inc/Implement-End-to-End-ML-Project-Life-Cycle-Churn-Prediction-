@@ -1,0 +1,2 @@
+2026-04-07 08:00:01,000 | INFO | service_started
+2026-04-07 08:00:05,000 | INFO | prediction_made label=benign prob_benign=0.9721
